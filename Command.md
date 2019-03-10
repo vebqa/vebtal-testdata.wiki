@@ -4,4 +4,4 @@
 | ----------------|-----------------------------------|-------------------------------|------------------------------|
 | createGermanIDCardNumber | blz=[12345]              |                               |                              |
 | createIBAN      | country=DE;AT                     |                               | create an IBAN with random digits |
-| validateIBAN    |                                   |                               |                              |
+| validateIBAN    |                                   |                               | validate a given IBAN        |
