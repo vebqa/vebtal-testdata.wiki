@@ -2,6 +2,6 @@
 
 | command         | target                            |value                          | description                  | 
 | ----------------|-----------------------------------|-------------------------------|------------------------------|
-| createGermanIDCardNumber | blz=[12345]              | [buffer name]                 | creates an ID                             |
-| createIBAN      | country=DE;AT                     | [buffer name]                 | create an IBAN with random digits |
-| validateIBAN    | [IBAN]                            |                               | validate a given IBAN        |
+| createGermanIDCardNumber | blz=[12345]              | [buffer name]                 | creates a random ID, configured with (optional) Behördenkennziffer; use a buffer name to return value for external testmanagement                             |
+| createIBAN      | country=DE;AT                     | [buffer name]                 | create an IBAN with random digits, configured with Country; use a buffer name to return value for external testmanagement   |
+| validateIBAN    | [IBAN]                            |                               | validate a given IBAN, IBAN can be plain string or pre-formatted        |
