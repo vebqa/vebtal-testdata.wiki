@@ -4,5 +4,5 @@
 | ----------------|-----------------------------------|-------------------------------|------------------------------|
 | createGermanIDCardNumber | blz=[12345];dob=[yymmdd];expire=[yymmdd]              | [buffer name]                 | creates a random ID, configured with (optional) Behördenkennziffer, birthday and date of expire; use a buffer name to return value for external testmanagement                             |
 | createIBAN      | country=[DE;AT]                    | [buffer name]                 | create an IBAN with random digits, configured with Country; use a buffer name to return value for external testmanagement   |
-| getBICfromIBAN  | [IBAN]                            | [buffer name]                 | return the BIC of a given IBAN, validate first |
+| getBankfromIBAN  | [IBAN]                            | [buffer name]                 | return the Bank code of a given IBAN, validate first |
 | validateIBAN    | [IBAN]                            |                               | validate a given IBAN, IBAN can be plain string or pre-formatted        |
