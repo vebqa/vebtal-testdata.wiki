@@ -7,3 +7,6 @@
 | getBankfromIBAN | [IBAN]                            | [optional: buffer name]                 | return the Bank code of a given IBAN, validate first |
 | getBICFromIBAN  | [IBAN]                            | [optional: buffer name]                 | return bank bic code of a given IBAN, validate first. German BIC only! |
 | validateIBAN    | [IBAN]                            |                               | validate a given IBAN, IBAN can be plain string or pre-formatted        |
+| getName         | name=f;gender=f;language=DE               | [optional: buffer name]       | generate a german, female first name |
+| getName         | name=f;gender=m;language=GB               | [optional: buffer name]       | generate a british, male first name |
+| getName         | name=l,language=DE               | [optional: buffer name]       | generate a german, last name |
